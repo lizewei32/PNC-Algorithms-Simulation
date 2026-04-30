@@ -1,0 +1,212 @@
+{
+  "name": "maze_hard",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "resolution": 0.1,
+  "start": [
+    1.0,
+    1.0
+  ],
+  "goal": [
+    18.0,
+    18.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 3.0,
+      "cy": 5.2,
+      "width": 0.4,
+      "height": 6.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 3.0,
+      "cy": 14.8,
+      "width": 0.4,
+      "height": 6.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 6.0,
+      "cy": 2.9,
+      "width": 0.4,
+      "height": 1.7999999999999998,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 6.0,
+      "cy": 10.100000000000001,
+      "width": 0.4,
+      "height": 7.800000000000001,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 9.0,
+      "cy": 5.2,
+      "width": 0.4,
+      "height": 2.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 9.0,
+      "cy": 12.0,
+      "width": 0.4,
+      "height": 4.800000000000001,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 9.0,
+      "cy": 18.8,
+      "width": 0.4,
+      "height": 2.4000000000000004,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 12.0,
+      "cy": 4.0,
+      "width": 0.4,
+      "height": 4.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 12.0,
+      "cy": 10.0,
+      "width": 0.4,
+      "height": 4.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 15.0,
+      "cy": 8.8,
+      "width": 0.4,
+      "height": 5.6000000000000005,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 15.0,
+      "cy": 17.200000000000003,
+      "width": 0.4,
+      "height": 5.6000000000000005,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 17.0,
+      "cy": 5.4,
+      "width": 0.4,
+      "height": 4.800000000000001,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 17.0,
+      "cy": 10.5,
+      "width": 0.4,
+      "height": 0.6000000000000005,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 17.0,
+      "cy": 14.100000000000001,
+      "width": 0.4,
+      "height": 1.8000000000000003,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 3.5999999999999996,
+      "cy": 4.0,
+      "width": 3.1999999999999997,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 14.8,
+      "cy": 4.0,
+      "width": 6.4,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 4.0,
+      "cy": 7.0,
+      "width": 1.9999999999999998,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 11.0,
+      "cy": 7.0,
+      "width": 4.0,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 8.4,
+      "cy": 10.0,
+      "width": 4.800000000000001,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 16.799999999999997,
+      "cy": 10.0,
+      "width": 2.400000000000001,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 4.6,
+      "cy": 13.0,
+      "width": 3.2,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 9.4,
+      "cy": 13.0,
+      "width": 3.2,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 16.0,
+      "width": 1.9999999999999998,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 17.0,
+      "cy": 16.0,
+      "width": 4.0,
+      "height": 0.4,
+      "angle": 0.0
+    }
+  ]
+}

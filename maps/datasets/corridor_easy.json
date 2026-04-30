@@ -1,0 +1,71 @@
+{
+  "name": "corridor_easy",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "start": [
+    2.5,
+    10.0
+  ],
+  "goal": [
+    19.0,
+    10.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 12.0,
+      "radius": 0.5,
+      "width": 16.0,
+      "height": 0.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 8.0,
+      "radius": 0.5,
+      "width": 16.0,
+      "height": 0.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 7.0,
+      "cy": 10.0,
+      "radius": 0.6,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 13.0,
+      "cy": 10.0,
+      "radius": 0.6,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 10.0,
+      "radius": 0.5,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.3,
+      "vertices": []
+    }
+  ],
+  "resolution": 0.1,
+  "map_type": "grid"
+}

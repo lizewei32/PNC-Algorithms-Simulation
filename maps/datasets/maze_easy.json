@@ -1,0 +1,41 @@
+{
+  "name": "maze_easy",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "start": [
+    3.0,
+    7.0
+  ],
+  "goal": [
+    18.0,
+    18.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 6.0,
+      "cy": 5.0,
+      "radius": 0.5,
+      "width": 0.5,
+      "height": 10.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 14.0,
+      "cy": 15.0,
+      "radius": 0.5,
+      "width": 0.5,
+      "height": 10.0,
+      "angle": 0.0,
+      "vertices": []
+    }
+  ],
+  "resolution": 0.1,
+  "map_type": "grid"
+}

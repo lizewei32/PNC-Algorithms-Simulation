@@ -1,0 +1,64 @@
+{
+  "name": "half_enclosed_easy",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "resolution": 0.1,
+  "start": [
+    1.0,
+    1.0
+  ],
+  "goal": [
+    18.0,
+    18.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 5.0,
+      "cy": 10.0,
+      "width": 0.8,
+      "height": 12.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 16.0,
+      "width": 10.0,
+      "height": 0.8,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 4.0,
+      "width": 10.0,
+      "height": 0.8,
+      "angle": 0.0
+    },
+    {
+      "type": "circle",
+      "cx": 8.0,
+      "cy": 10.0,
+      "radius": 1.0
+    },
+    {
+      "type": "circle",
+      "cx": 12.0,
+      "cy": 14.0,
+      "radius": 0.8
+    },
+    {
+      "type": "rectangle",
+      "cx": 15.0,
+      "cy": 10.0,
+      "width": 2.0,
+      "height": 1.5,
+      "angle": 0.3
+    }
+  ]
+}

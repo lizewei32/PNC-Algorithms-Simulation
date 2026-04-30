@@ -1,0 +1,126 @@
+# 规划算法参数配置
+
+common:
+  goal_tolerance: 0.5     # 到达终点的误差 (m)
+  safety_margin: 0.15     # 障碍物安全膨胀半径 (m)
+
+astar:
+  heuristic: "euclidean"  # euclidean / manhattan / diagonal
+  allow_diagonal: true
+  diagonal_cost: 1.414
+  weight_h: 3.0
+
+dijkstra:
+  allow_diagonal: true
+  diagonal_cost: 1.414
+  weight_h: 3.0
+
+bidirectional_astar:
+  heuristic: "euclidean"  # euclidean / manhattan / diagonal
+  allow_diagonal: true
+  diagonal_cost: 1.414
+  weight_h: 3.0
+
+theta_star:
+  heuristic: "euclidean"  # euclidean / diagonal
+  allow_diagonal: true
+  weight_h: 3.0           # >1 �? Weighted Theta*，加速但牺牲最优�?
+
+jps:
+  allow_diagonal: true
+  diagonal_cost: 1.414    # 仅用于路径重建，跳跃代价�? hypot 计算
+  weight_h: 3.0
+
+rrt:
+  max_iter: 5000          # 最大迭代�?�数
+  step_size: 0.5          # 树扩展�?�长 (m)
+  goal_sample_rate: 0.1   # 直接采样�?标点的�?�率
+  goal_tolerance: 0.5     # 到达终点容差 (m)
+  search_radius: 1.0      # 近邻搜索半径 (m)
+
+rrt_star:
+  max_iter: 5000
+  step_size: 0.5
+  goal_sample_rate: 0.1
+  goal_tolerance: 0.5
+  search_radius: 1.5      # rewire 搜索半径 (m)
+
+rrt_connect:
+  max_iter: 5000
+  step_size: 0.5          # 单�?�扩展距�? (m)
+  goal_tolerance: 0.3     # 两树相遇容差 (m)
+  n_check: 5              # 碰撞检测插值点�?
+
+em_planner:
+  max_iter: 50            # EM 最大迭代轮次
+  resample_step: 0.3      # 重采样间距 (m)
+  lr: 0.08                # M 步梯度下降学习率（小步长防止发散）
+  gd_steps: 25            # 每轮 M 步的梯度迭代次数
+  conv_thr: 0.001         # 收敛阈值 (m)
+  w_ref: 3.0              # 参考点偏差权重
+  w_smooth: 2.0           # 路径平滑权重（二阶 Laplacian）
+  w_obs: 15.0             # 障碍物排斥权重
+  safe_dist: 0.35         # 最小安全距离 (m)
+  e_search_r: 0.5         # E 步局部搜索半径 (m)（仅对不安全点生效）
+  e_samples: 16           # E 步每节点采样数量
+  max_grad_norm: 0.5      # 单步梯度截断上限 (m)
+
+teb_go:
+  max_iter: 40            # 最大 LM 迭代轮次（二阶收敛，通常 5~15 轮即可）
+  resample_step: 0.3      # 重采样间距 (m)
+  conv_thr: 0.0001        # 收敛阈值 (m)
+  w_obs: 12.0             # 障碍物排斥权重
+  w_elastic: 5.0          # 弹性约束权重
+  w_smooth: 3.0           # 路径平滑权重
+  safe_dist: 0.35         # 最小安全距离 (m)
+  lm_init: 0.01           # LM 初始阻尼系数 λ
+  lm_factor: 10.0         # LM λ 调整倍率
+
+dwa:
+  v_max: 1.0            # 最大线速度 (m/s)
+  v_min: 0.0            # 最小线速度 (m/s)
+  w_max: 1.5            # 最大角速度 (rad/s)
+  a_max: 1.5            # 最大线加速度 (m/s²)
+  alpha_max: 6.0        # 最大角加速度 (rad/s²)
+  dt: 0.2               # 模拟步长 (s)
+  predict_time: 1.5     # 轨迹预测时间 (s)
+  v_reso: 0.2           # 线速度采样分辨率 (m/s)
+  w_reso: 0.2           # 角速度采样分辨率 (rad/s)
+  safe_radius: 0.5      # 碰撞检测半径 (m)
+  goal_tolerance: 0.5   # 到达终点容差 (m)
+  max_iter: 2000        # 最大导航步数
+  w_heading: 1.5        # 目标朝向权重
+  w_clearance: 1.5      # 净空权重
+  w_velocity: 0.5       # 速度权重
+  w_angular: 1.5        # 角速度惩罚权重（抑制螺旋圆弧轨迹）
+  w_progress: 1.5       # 靠近目标进度奖励权重
+  max_traj_vis: 30      # 可视化最大候选轨迹数
+  lookahead_dist: 2.0   # 全局路径前视距离 (m)
+  stuck_dist: 0.2       # 卡顿判定：N步总位移阈值 (m)
+  stuck_steps: 30       # 卡顿判定窗口步数
+
+teb:
+  max_iter: 80            # 最大迭代轮次
+  resample_step: 0.3      # 重采样间距 (m)
+  lr: 0.05                # 梯度下降学习率
+  conv_thr: 0.002         # 收敛阈值 (m)
+  w_obs: 12.0             # 障碍物排斥权重
+  w_elastic: 5.0          # 弹性约束权重（保持节点等间距）
+  w_smooth: 3.0           # 路径平滑权重（二阶 Laplacian）
+  safe_dist: 0.35         # 最小安全距离 (m)
+  max_grad_norm: 0.5      # 单步梯度截断上限 (m)
+
+hybrid_astar:
+  step_size: 1.0          # 弧长步长 (m)
+  n_steer: 7              # 转向角离散数量
+  h_cost_weight: 3.0      # �?发式代价权重
+  gear_cost: 5.0          # 换挡代价
+  steer_cost: 0.1         # �?向代�?
+  steer_change_cost: 0.5  # �?向变化代�?
+  goal_tolerance: 1.0     # 到达终点容差 (m)
+
+voronoi:
+  clearance_weight: 2.0   # 净空权重（越大路径越偏离障碍）
+  goal_tolerance: 0.5     # 到达终点容差 (m)
+  gvd_tol_cells: 1.0      # 骨架容差（格数），增大可改善连通性
+  gvd_min_dist: 0.0       # 纳入骨架的最小净空 (m)

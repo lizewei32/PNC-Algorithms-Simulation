@@ -1,0 +1,21 @@
+# 机器人物理参数配置
+
+robot:
+  # 机器人类型: differential / ackermann / omni
+  type: "differential"
+
+  # 几何尺寸 (单位: m)
+  length: 0.5
+  width: 0.4
+  wheelbase: 0.3          # 轴距（仅 Ackermann）
+  wheel_radius: 0.08
+
+  # 运动学约束
+  max_speed: 2.0          # 最大线速度 (m/s)
+  min_speed: -0.5         # 最小线速度（允许倒车）
+  max_accel: 1.0          # 最大线加速度 (m/s²)
+  max_angular_speed: 1.5  # 最大角速度 (rad/s)
+  max_steer_angle: 0.6    # 最大转向角 (rad) ~34°
+
+  # 仿真步长
+  dt: 0.05                # 控制周期 (s)

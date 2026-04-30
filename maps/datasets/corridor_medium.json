@@ -1,0 +1,121 @@
+{
+  "name": "corridor_medium",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "start": [
+    1.5,
+    4.0
+  ],
+  "goal": [
+    18.5,
+    16.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 5.0,
+      "cy": 5.5,
+      "radius": 0.5,
+      "width": 8.0,
+      "height": 0.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 5.0,
+      "cy": 2.5,
+      "radius": 0.5,
+      "width": 8.0,
+      "height": 0.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 8.5,
+      "cy": 10.0,
+      "radius": 0.5,
+      "width": 0.5,
+      "height": 10.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 11.5,
+      "cy": 10.0,
+      "radius": 0.5,
+      "width": 0.5,
+      "height": 10.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 15.0,
+      "cy": 14.5,
+      "radius": 0.5,
+      "width": 8.0,
+      "height": 0.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 15.0,
+      "cy": 17.5,
+      "radius": 0.5,
+      "width": 8.0,
+      "height": 0.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 4.0,
+      "cy": 4.0,
+      "radius": 0.5,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 10.0,
+      "cy": 8.0,
+      "radius": 0.6,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 10.0,
+      "cy": 12.0,
+      "radius": 0.6,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 16.0,
+      "cy": 16.0,
+      "radius": 0.5,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    }
+  ],
+  "resolution": 0.1,
+  "map_type": "grid"
+}

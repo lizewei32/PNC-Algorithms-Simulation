@@ -1,0 +1,132 @@
+{
+  "name": "maze_medium",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "resolution": 0.1,
+  "start": [
+    1.0,
+    1.0
+  ],
+  "goal": [
+    18.0,
+    18.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 4.0,
+      "cy": 6.0,
+      "width": 0.4,
+      "height": 6.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 4.0,
+      "cy": 14.0,
+      "width": 0.4,
+      "height": 4.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 8.0,
+      "cy": 4.0,
+      "width": 0.4,
+      "height": 2.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 8.0,
+      "cy": 12.0,
+      "width": 0.4,
+      "height": 8.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 12.0,
+      "cy": 8.0,
+      "width": 0.4,
+      "height": 10.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 12.0,
+      "cy": 16.0,
+      "width": 0.4,
+      "height": 0.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 16.0,
+      "cy": 8.0,
+      "width": 0.4,
+      "height": 10.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 16.0,
+      "cy": 16.0,
+      "width": 0.4,
+      "height": 0.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 20.0,
+      "cy": 6.0,
+      "width": 0.4,
+      "height": 6.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 20.0,
+      "cy": 14.0,
+      "width": 0.4,
+      "height": 4.0,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 4.0,
+      "cy": 6.0,
+      "width": 2.0,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 12.0,
+      "cy": 6.0,
+      "width": 8.0,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 4.0,
+      "cy": 10.0,
+      "width": 2.0,
+      "height": 0.4,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 12.0,
+      "cy": 10.0,
+      "width": 8.0,
+      "height": 0.4,
+      "angle": 0.0
+    }
+  ]
+}

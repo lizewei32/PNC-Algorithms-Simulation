@@ -1,0 +1,64 @@
+{
+  "name": "enclosed_medium",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "resolution": 0.1,
+  "start": [
+    1.0,
+    1.0
+  ],
+  "goal": [
+    18.0,
+    18.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 5.0,
+      "width": 0.5,
+      "height": 7.5,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 15.0,
+      "width": 0.5,
+      "height": 7.5,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 5.0,
+      "cy": 10.0,
+      "width": 7.5,
+      "height": 0.5,
+      "angle": 0.0
+    },
+    {
+      "type": "rectangle",
+      "cx": 15.0,
+      "cy": 10.0,
+      "width": 7.5,
+      "height": 0.5,
+      "angle": 0.0
+    },
+    {
+      "type": "circle",
+      "cx": 16.461699190894514,
+      "cy": 5.4619289531321975,
+      "radius": 0.5054761750065105
+    },
+    {
+      "type": "circle",
+      "cx": 15.490166144898232,
+      "cy": 16.31679001178131,
+      "radius": 0.5940037800753574
+    }
+  ]
+}

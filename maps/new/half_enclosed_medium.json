@@ -1,0 +1,118 @@
+{
+  "name": "half_enclosed_medium",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "start": [
+    1.0,
+    1.0
+  ],
+  "goal": [
+    18.0,
+    18.0
+  ],
+  "obstacles": [
+    {
+      "type": "rectangle",
+      "cx": 4.0,
+      "cy": 10.0,
+      "radius": 0.5,
+      "width": 0.6,
+      "height": 14.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 16.0,
+      "cy": 10.0,
+      "radius": 0.5,
+      "width": 0.6,
+      "height": 14.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 7.0,
+      "cy": 6.0,
+      "radius": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 13.0,
+      "cy": 6.0,
+      "radius": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "rectangle",
+      "cx": 10.0,
+      "cy": 8.0,
+      "radius": 0.5,
+      "width": 2.5,
+      "height": 1.5,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 7.0,
+      "cy": 12.0,
+      "radius": 0.8,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "circle",
+      "cx": 13.0,
+      "cy": 12.0,
+      "radius": 0.8,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": []
+    },
+    {
+      "type": "polygon",
+      "cx": 12.25,
+      "cy": 17.0,
+      "radius": 0.5,
+      "width": 1.0,
+      "height": 1.0,
+      "angle": 0.0,
+      "vertices": [
+        [
+          8.5,
+          16.5
+        ],
+        [
+          16.0,
+          16.5
+        ],
+        [
+          16.0,
+          17.5
+        ],
+        [
+          8.5,
+          17.5
+        ]
+      ]
+    }
+  ],
+  "resolution": 0.1,
+  "map_type": "grid"
+}

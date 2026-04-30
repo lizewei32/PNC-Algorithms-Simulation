@@ -1,0 +1,17 @@
+{
+  "name": "simple_room",
+  "width": 20.0,
+  "height": 20.0,
+  "origin": [0.0, 0.0],
+  "resolution": 0.1,
+  "start": [1.0, 1.0],
+  "goal": [18.0, 18.0],
+  "obstacles": [
+    {"type": "circle",    "cx": 5.0,  "cy": 5.0,  "radius": 1.0},
+    {"type": "circle",    "cx": 10.0, "cy": 5.0,  "radius": 1.5},
+    {"type": "circle",    "cx": 15.0, "cy": 10.0, "radius": 1.0},
+    {"type": "circle",    "cx": 8.0,  "cy": 15.0, "radius": 1.2},
+    {"type": "rectangle", "cx": 12.0, "cy": 12.0, "width": 3.0, "height": 2.0, "angle": 0.0},
+    {"type": "rectangle", "cx": 4.0,  "cy": 14.0, "width": 2.0, "height": 4.0, "angle": 0.3}
+  ]
+}

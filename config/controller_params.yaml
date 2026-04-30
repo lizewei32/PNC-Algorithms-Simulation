@@ -1,0 +1,53 @@
+# 控制算法参数配置
+
+pid:
+  # 线速度 PID
+  linear:
+    kp: 1.2
+    ki: 0.01
+    kd: 0.05
+    max_output: 2.0
+    min_output: -0.5
+
+  # 角速度 PID
+  angular:
+    kp: 2.0
+    ki: 0.005
+    kd: 0.1
+    max_output: 1.5
+    min_output: -1.5
+
+pure_pursuit:
+  lookahead_min: 0.5      # 最小前视距离 (m)
+  lookahead_max: 3.0      # 最大前视距离 (m)
+  k_lookahead: 0.5        # 速度自适应前视增益
+  target_speed: 1.5       # 目标线速度 (m/s)
+
+stanley:
+  k_gain: 1.0             # 横向误差增益
+  ks_gain: 0.1            # 软约束增益（防止零速度奇异）
+  target_speed: 1.5       # 目标线速度 (m/s)
+
+mpc:
+  horizon: 10             # 预测时域步数
+  dt: 0.1                 # MPC 内部时间步长 (s)
+  target_speed: 1.5       # 目标线速度 (m/s)
+
+  # 状态权重矩阵 Q 对角元素 [x, y, yaw, v]
+  Q: [10.0, 10.0, 5.0, 1.0]
+
+  # 终端权重矩阵 Qf 对角元素
+  Qf: [20.0, 20.0, 10.0, 2.0]
+
+  # 控制量权重矩阵 R 对角元素 [accel, steer_rate]
+  R: [0.1, 0.1]
+
+  # 控制量变化率权重 Rd
+  Rd: [1.0, 1.0]
+
+  # 约束
+  max_accel: 1.0
+  min_accel: -1.0
+  max_steer: 0.6
+  min_steer: -0.6
+  max_steer_rate: 0.5
