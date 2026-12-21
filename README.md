@@ -17,6 +17,73 @@ A **Planning & Control (PNC) algorithm simulation and verification platform** fo
 
 ---
 
+## Demo Result
+
+Map: `maze_easy`. Blue dashed: planned path, red: actual trajectory. Right side: speed and angular speed curves.
+
+### Planners (controller: Pure Pursuit)
+
+| Planner | Plan time (ms) | Planned length (m) | Actual length (m) | Travel time (s) |
+|---------|---------------:|-------------------:|------------------:|----------------:|
+| A\* | 69.5 | 25.55 | 24.90 | 16.6 |
+| Dijkstra | 242.7 | 22.88 | 22.73 | 15.2 |
+| Bidirectional A\* | 39.4 | 24.54 | 24.00 | 16.0 |
+| JPS | 16.5 | 22.89 | 22.28 | 14.9 |
+| Theta\* | 456.1 | 21.87 | 21.60 | 14.4 |
+| RRT | 19.6 | 29.58 | 28.05 | 18.7 |
+| RRT\* | 74.6 | 30.57 | 25.80 | 17.2 |
+| RRT-Connect | 2.0 | 28.11 | 21.38 | 14.3 |
+| Hybrid A\* | 150.4 | 22.58 | 22.35 | 14.9 |
+| DWA | 118.1 | 26.76 | 25.28 | 16.9 |
+| TEB | 157.2 | 22.34 | 22.05 | 14.7 |
+| TEB-GO | 198.0 | 22.79 | 22.88 | 15.3 |
+| Voronoi | 54.7 | 35.46 | 34.65 | 23.1 |
+| EM Planner | 609.3 | 22.89 | 22.57 | 15.1 |
+
+<table>
+<tr>
+<td align="center">A*<br><img src="docs/astar_pure_pursuit.gif" width="400"></td>
+<td align="center">Dijkstra<br><img src="docs/dijkstra_pure_pursuit.gif" width="400"></td>
+</tr>
+<tr>
+<td align="center">Bidirectional A*<br><img src="docs/bidirectional_astar_pure_pursuit.gif" width="400"></td>
+<td align="center">JPS<br><img src="docs/jps_pure_pursuit.gif" width="400"></td>
+</tr>
+<tr>
+<td align="center">Theta*<br><img src="docs/theta_star_pure_pursuit.gif" width="400"></td>
+<td align="center">RRT<br><img src="docs/rrt_pure_pursuit.gif" width="400"></td>
+</tr>
+<tr>
+<td align="center">RRT*<br><img src="docs/rrt_star_pure_pursuit.gif" width="400"></td>
+<td align="center">RRT-Connect<br><img src="docs/rrt_connect_pure_pursuit.gif" width="400"></td>
+</tr>
+<tr>
+<td align="center">Hybrid A*<br><img src="docs/hybrid_astar_pure_pursuit.gif" width="400"></td>
+<td align="center">DWA<br><img src="docs/dwa_pure_pursuit.gif" width="400"></td>
+</tr>
+<tr>
+<td align="center">TEB<br><img src="docs/teb_pure_pursuit.gif" width="400"></td>
+<td align="center">TEB-GO<br><img src="docs/teb_go_pure_pursuit.gif" width="400"></td>
+</tr>
+<tr>
+<td align="center">Voronoi<br><img src="docs/voronoi_pure_pursuit.gif" width="400"></td>
+<td align="center">EM Planner<br><img src="docs/em_planner_pure_pursuit.gif" width="400"></td>
+</tr>
+</table>
+
+### Controllers (planner: A\*)
+
+| Controller | Success | Actual length (m) | Travel time (s) | Peak accel (m/s²) |
+|------------|:-------:|------------------:|----------------:|------------------:|
+| Pure Pursuit | Yes | 24.90 | 16.6 | 30.0 |
+| MPC | Yes | 24.52 | 17.1 | 2.0 |
+| PID | No (2000 steps, goal not reached) | - | - | - |
+| Stanley | No (2000 steps, goal not reached) | - | - | - |
+
+<img src="docs/astar_mpc.gif" width="400">
+
+---
+
 ## Supported Algorithms
 
 ### Path Planning
